@@ -1,0 +1,126 @@
+body{
+    background-color:#1b1b1b;
+    color:white;
+    margin:0;
+    font-family:Arial;
+}
+
+
+/* MENÚ */
+
+.menu{
+    background-color:#1f7a2e;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 50px;
+}
+
+.links a{
+    color:white;
+    text-decoration:none;
+    margin-left:30px;
+}
+
+
+/* PRESENTACIÓN */
+
+.principal{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:80px 50px;
+}
+
+.texto{
+    width:500px;
+}
+
+.texto h1{
+    font-size:50px;
+}
+
+.texto p{
+    color:gray;
+    margin-top:30px;
+    margin-bottom:40px;
+}
+
+.boton{
+    background-color:#1f7a2e;
+    color:white;
+    text-decoration:none;
+    padding:15px 40px;
+}
+
+.foto img{
+    width:300px;
+    height:300px;
+    border-radius:50%;
+}
+
+
+/* TÍTULOS */
+
+.titulo,
+.titulo2{
+    text-align:center;
+    margin-top:80px;
+}
+
+
+/* TRABAJOS */
+
+.trabajos{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:30px;
+}
+
+.trabajos img{
+    width:400px;
+    height:300px;
+    object-fit:cover;
+}
+
+
+/* GALERÍA */
+
+.galeria{
+    width:80%;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    margin-top:40px;
+}
+
+.galeria img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+
+/* JUGUETES */
+
+.juguetes{
+    width:80%;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+
+    margin-top:40px;
+    margin-bottom:80px;
+}
+
+.juguetes img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    background:white;
+}
